@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet & Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --roxo-principal: #3f2a56;
+            --laranja: #f9af6b;
+            --salmao: #f27265;
+            --azul-turquesa: #03a89e;
+            --azul-claro: #98e0d4;
+            --creme: #fbf5e7;
+        }
+
+        .bg-roxo-principal {
+            background-color: var(--roxo-principal);
+        }
+
+        .text-roxo-principal {
+            color: var(--roxo-principal);
+        }
+
+        .bg-laranja {
+            background-color: var(--laranja);
+        }
+
+        .text-laranja {
+            color: var(--laranja);
+        }
+
+        .bg-salmao {
+            background-color: var(--salmao);
+        }
+
+        .text-salmao {
+            color: var(--salmao);
+        }
+
+        .bg-azul-turquesa {
+            background-color: var(--azul-turquesa);
+        }
+
+        .text-azul-turquesa {
+            color: var(--azul-turquesa);
+        }
+
+        .bg-azul-claro {
+            background-color: var(--azul-claro);
+        }
+
+        .text-azul-claro {
+            color: var(--azul-claro);
+        }
+
+        .bg-creme {
+            background-color: var(--creme);
+        }
+
+        .text-creme {
+            color: var(--creme);
+        }
+
+        .hero-background {
+            background-image: url('images/banner pet shop.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+    </style>
+</head>
+
+<body class="bg-creme text-roxo-principal">
+
+    <header class="bg-roxo-principal text-creme p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="flex items-center">
+                <img src="images/logo pet shop.PNG" alt="Logo da Pet & Style" class="h-10">
+            </a>
+            <nav>
+                <ul class="hidden md:flex space-x-4">
+                    <li><a href="#produtos" class="hover:text-laranja">Produtos</a></li>
+                    <li><a href="#depoimentos" class="hover:text-laranja">Depoimentos</a></li>
+                    <li><a href="#contato" class="hover:text-laranja">Contato</a></li>
+                </ul>
+                <button class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section
+        class="hero-background text-creme text-center p-8 md:p-16 h-[50vh] flex flex-col justify-center items-center">
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight text-shadow">Cuidados para o Seu Melhor Amigo</h1>
+        <p class="mt-4 md:mt-6 text-lg md:text-xl max-w-2xl text-shadow">Descubra uma curadoria única de produtos que
+            combinam
+            design, qualidade e bem-estar ao seu pet.</p>
+        <button
+            class="mt-8 bg-laranja text-roxo-principal font-bold py-3 px-6 rounded-full hover:bg-salmao transition duration-300">Explore</button>
+    </section>
+
+    <section id="produtos" class="container mx-auto my-12 px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Nossos produtos</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div
+                class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                <img src="images/pet food.jpg" alt="Ração para Pets" class="w-full h-48 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold mb-2">Ração Premium</h3>
+                    <p class="text-gray-600">Nutrição completa para cães e gatos de todas as idades.</p>
+                    <p class="text-2xl font-bold text-salmao mt-4">R$ 89,90</p>
+                </div>
+            </div>
+
+            <div
+                class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                <img src="images/pet first aid kit.jpg" alt="Medicina para Pets" class="w-full h-48 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold mb-2">Kit de Primeiros Socorros</h3>
+                    <p class="text-gray-600">Itens essenciais para a saúde e bem-estar do seu pet.</p>
+                    <p class="text-2xl font-bold text-salmao mt-4">R$ 129,90</p>
+                </div>
+            </div>
+
+            <div
+                class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                <img src="images/interactive pet toys.jpg" alt="Brinquedos para Pets" class="w-full h-48 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold mb-2">Brinquedos Interativos</h3>
+                    <p class="text-gray-600">Estimule a mente e o corpo do seu pet com diversão.</p>
+                    <p class="text-2xl font-bold text-salmao mt-4">R$ 49,90</p>
+                </div>
+            </div>
+
+            <div
+                class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                <img src="images/dog collar.jpg" alt="Acessórios para Pets" class="w-full h-48 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold mb-2">Coleira de Couro</h3>
+                    <p class="text-gray-600">Elegância e durabilidade para os passeios.</p>
+                    <p class="text-2xl font-bold text-salmao mt-4">R$ 159,90</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="bg-azul-claro py-12 px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">O que nossos clientes dizem</h2>
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="italic text-lg">"Encontrei a coleira perfeita para o meu Golden. Além de linda, é super
+                    resistente!"</p>
+                <p class="font-bold mt-4">- Ana Souza</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="italic text-lg">"A Pet & Style é minha loja favorita! Produtos de qualidade e atendimento
+                    excepcional."</p>
+                <p class="font-bold mt-4">- João Oliveira</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="italic text-lg">"Meu gato amou o brinquedo interativo. Passa horas com ele, super
+                    recomendo!"</p>
+                <p class="font-bold mt-4">- Maria Fernandes</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="container mx-auto my-12 px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Fale conosco</h2>
+        <div class="flex flex-col md:flex-row gap-8 items-center justify-center">
+            <div class="w-full md:w-1/2 bg-white p-8 rounded-lg shadow-md">
+                <h3 class="text-2xl font-bold mb-4">Informações de contato</h3>
+                <p class="text-gray-600 mb-2"><span class="font-bold">E-mail:</span> contato@petstyle.com.br</p>
+                <p class="text-gray-600"><span class="font-bold">Telefone:</span> (11) 99999-9999</p>
+            </div>
+            <div class="w-full md:w-1/2 bg-white p-8 rounded-lg shadow-md">
+                <h3 class="text-2xl font-bold mb-4">Envie uma mensagem</h3>
+                <form>
+                    <div class="mb-4">
+                        <label for="nome" class="block text-gray-700">Nome:</label>
+                        <input type="text" id="nome"
+                            class="w-full mt-1 p-2 border border-gray-300 rounded-md focus:ring-salmao focus:border-salmao">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-gray-700">E-mail:</label>
+                        <input type="email" id="email"
+                            class="w-full mt-1 p-2 border border-gray-300 rounded-md focus:ring-salmao focus:border-salmao">
+                    </div>
+                    <div class="mb-4">
+                        <label for="mensagem" class="block text-gray-700">Mensagem:</label>
+                        <textarea id="mensagem" rows="4"
+                            class="w-full mt-1 p-2 border border-gray-300 rounded-md focus:ring-salmao focus:border-salmao"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-laranja text-roxo-principal font-bold py-2 rounded-md hover:bg-salmao transition duration-300">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-roxo-principal text-creme text-center p-6 mt-12">
+        <p>&copy; 2025 Pet & Style. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
